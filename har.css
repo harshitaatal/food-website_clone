@@ -1,0 +1,320 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: #ff6600;
+    color: white;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+#logo img {
+    height: 50px;
+}
+
+#navbar ul {
+    list-style: none;
+    display: flex;
+}
+
+#navbar ul li {
+    margin: 0 15px;
+}
+
+#navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+    #navbar {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    #navbar ul {
+        flex-direction: column;
+        text-align: center;
+        display: none;
+    }
+
+    #navbar.active ul {
+        display: flex;
+    }
+}
+
+/* Home Section */
+#home {
+    height: 100vh;
+    background: url('home-bg.jpg') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+#home h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+#home p {
+    font-size: 1.3rem;
+    max-width: 600px;
+}
+
+/* Button */
+.btn {
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+    background: #ff3300;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: all 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    color: #ff3300;
+    border: 2px solid #ff3300;
+}
+
+/* Services Section */
+.services-container {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#services {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 300px;
+    transition: 0.3s;
+}
+
+.box img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.box:hover {
+    transform: scale(1.05);
+}
+
+/* Clients Section */
+#client-section {
+    position: relative;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Client Section Background Image */
+#client-section::before {
+    content: "";
+    position: absolute;
+    background: url('../food.jpg');
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.4;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Client Logos */
+#clients {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#clients img {
+    width: 100px;
+    transition: 0.3s;
+}
+
+#clients img:hover {
+    transform: scale(1.1);
+}
+
+/* Contact Us */
+#contact {
+    position: relative;
+    padding: 50px 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contact Section Background Image */
+#contact::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.8;
+    background: url('contact.jpg') no-repeat center center/cover;
+    filter: blur(4px);
+}
+
+/* Contact Form */
+#Contact-box {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(12px);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 500px;
+    animation: fadeIn 1s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Form Inputs */
+#Contact-box form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#Contact-box label {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #fff;
+    text-align: left;
+    width: 100%;
+}
+
+/* Inputs & Textarea */
+#Contact-box input,
+#Contact-box textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1rem;
+    border: none;
+    background: rgba(255, 255, 255, 0.85);
+    transition: all 0.3s ease-in-out;
+}
+
+/* Message Box */
+#Contact-box textarea {
+    height: 100px;
+    resize: none;
+}
+
+/* Input Focus */
+#Contact-box input:focus,
+#Contact-box textarea:focus {
+    outline: none;
+    border: 2px solid #ff6600;
+    background: white;
+    box-shadow: 0 0 10px rgba(255, 102, 0, 0.5);
+}
+
+/* Submit Button */
+#Contact-box button {
+    background: linear-gradient(135deg, #ff6600, #ff3300);
+    color: white;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 5px 10px rgba(255, 102, 0, 0.4);
+}
+
+#Contact-box button:hover {
+    background: white;
+    color: #ff6600;
+    border: 2px solid #ff6600;
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #222;
+    color: white;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #home h1 {
+        font-size: 2rem;
+    }
+    
+    #home p {
+        font-size: 1rem;
+    }
+
+    .box {
+        width: 90%;
+    }
+
+    #clients img {
+        width: 80px;
+    }
+}
+
+@media (max-width: 480px) {
+    #home h1 {
+        font-size: 1.8rem;
+    }
+
+    #home p {
+        font-size: 0.9rem;
+    }
+}
